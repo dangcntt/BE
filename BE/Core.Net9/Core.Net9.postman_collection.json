@@ -1,0 +1,2284 @@
+﻿{
+  "info": {
+    "name": "Core.Net9 API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "POST /api/v1/Auth/login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Auth/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Auth",
+                "login"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022userName\u0022: \u0022string\u0022,\r\n  \u0022password\u0022: \u0022string\u0022,\r\n  \u0022token\u0022: \u0022string\u0022,\r\n  \u0022refreshToken\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Auth/login"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Auth/register",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Auth/register",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Auth",
+                "register"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022userName\u0022: \u0022string\u0022,\r\n  \u0022email\u0022: \u0022string\u0022,\r\n  \u0022passwordSalt\u0022: \u0022string\u0022,\r\n  \u0022passwordHash\u0022: \u0022string\u0022,\r\n  \u0022fullName\u0022: \u0022string\u0022,\r\n  \u0022avatar\u0022: \u0022string\u0022,\r\n  \u0022idCBCC\u0022: \u0022string\u0022,\r\n  \u0022donVi\u0022: \u0022\u0022,\r\n  \u0022phongBan\u0022: \u0022\u0022,\r\n  \u0022donViIds\u0022: [],\r\n  \u0022donViIdsByUnitRole\u0022: [],\r\n  \u0022unitTreeRange\u0022: [],\r\n  \u0022unitRoleView\u0022: \u0022\u0022,\r\n  \u0022unitRoleId\u0022: \u0022string\u0022,\r\n  \u0022unitRoleCode\u0022: \u0022string\u0022,\r\n  \u0022levelUnitRole\u0022: 0,\r\n  \u0022isAppAuthentication\u0022: false,\r\n  \u0022isVerified\u0022: false,\r\n  \u0022isActived\u0022: false,\r\n  \u0022isSyncPasswordSuccess\u0022: false,\r\n  \u0022isRequireChangePassword\u0022: false,\r\n  \u0022isRequireVerify\u0022: false,\r\n  \u0022password\u0022: \u0022string\u0022,\r\n  \u0022oldPassword\u0022: \u0022string\u0022,\r\n  \u0022ability\u0022: [],\r\n  \u0022permissions\u0022: [],\r\n  \u0022menu\u0022: [],\r\n  \u0022token\u0022: \u0022string\u0022,\r\n  \u0022isOnlySeeMe\u0022: false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Auth/register"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Auth/refresh-token",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Auth/refresh-token",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Auth",
+                "refresh-token"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022userName\u0022: \u0022string\u0022,\r\n  \u0022password\u0022: \u0022string\u0022,\r\n  \u0022token\u0022: \u0022string\u0022,\r\n  \u0022refreshToken\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Auth/refresh-token"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "DiaGioiHanhChinh",
+      "item": [
+        {
+          "name": "POST /api/v1/DiaGioiHanhChinh/create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DiaGioiHanhChinh/create",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DiaGioiHanhChinh",
+                "create"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022name\u0022: \u0022string\u0022,\r\n  \u0022idDonViCha\u0022: \u0022string\u0022,\r\n  \u0022code\u0022: \u0022string\u0022,\r\n  \u0022sort\u0022: 0,\r\n  \u0022level\u0022: 0,\r\n  \u0022oldId\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/DiaGioiHanhChinh/create"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/DiaGioiHanhChinh/update",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DiaGioiHanhChinh/update",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DiaGioiHanhChinh",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022name\u0022: \u0022string\u0022,\r\n  \u0022idDonViCha\u0022: \u0022string\u0022,\r\n  \u0022code\u0022: \u0022string\u0022,\r\n  \u0022sort\u0022: 0,\r\n  \u0022level\u0022: 0,\r\n  \u0022oldId\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/DiaGioiHanhChinh/update"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/DiaGioiHanhChinh/delete",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DiaGioiHanhChinh/delete",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DiaGioiHanhChinh",
+                "delete"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022name\u0022: \u0022string\u0022,\r\n  \u0022idDonViCha\u0022: \u0022string\u0022,\r\n  \u0022code\u0022: \u0022string\u0022,\r\n  \u0022sort\u0022: 0,\r\n  \u0022level\u0022: 0,\r\n  \u0022oldId\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/DiaGioiHanhChinh/delete"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DiaGioiHanhChinh/get-list-Child/{code}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DiaGioiHanhChinh/get-list-Child/{code}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DiaGioiHanhChinh",
+                "get-list-Child",
+                "{code}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DiaGioiHanhChinh/get-list-Child/{code}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DiaGioiHanhChinh/get-list-by-level/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DiaGioiHanhChinh/get-list-by-level/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DiaGioiHanhChinh",
+                "get-list-by-level",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DiaGioiHanhChinh/get-list-by-level/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DiaGioiHanhChinh/get-by-id/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DiaGioiHanhChinh/get-by-id/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DiaGioiHanhChinh",
+                "get-by-id",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DiaGioiHanhChinh/get-by-id/{id}"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "DonVi",
+      "item": [
+        {
+          "name": "POST /api/v1/DonVi/create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/create",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "create"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022maCoQuan\u0022: \u0022string\u0022,\r\n  \u0022ten\u0022: \u0022string\u0022,\r\n  \u0022donViCha\u0022: \u0022string\u0022,\r\n  \u0022maCoQuanCha\u0022: \u0022string\u0022,\r\n  \u0022capDV\u0022: 0,\r\n  \u0022oldId\u0022: \u0022string\u0022,\r\n  \u0022isSyncQG\u0022: false,\r\n  \u0022sort\u0022: 0,\r\n  \u0022isSyncDashboard\u0022: false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/DonVi/create"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/DonVi/update",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/update",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022maCoQuan\u0022: \u0022string\u0022,\r\n  \u0022ten\u0022: \u0022string\u0022,\r\n  \u0022donViCha\u0022: \u0022string\u0022,\r\n  \u0022maCoQuanCha\u0022: \u0022string\u0022,\r\n  \u0022capDV\u0022: 0,\r\n  \u0022oldId\u0022: \u0022string\u0022,\r\n  \u0022isSyncQG\u0022: false,\r\n  \u0022sort\u0022: 0,\r\n  \u0022isSyncDashboard\u0022: false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/DonVi/update"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/DonVi/delete",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/delete",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "delete"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022maCoQuan\u0022: \u0022string\u0022,\r\n  \u0022ten\u0022: \u0022string\u0022,\r\n  \u0022donViCha\u0022: \u0022string\u0022,\r\n  \u0022maCoQuanCha\u0022: \u0022string\u0022,\r\n  \u0022capDV\u0022: 0,\r\n  \u0022oldId\u0022: \u0022string\u0022,\r\n  \u0022isSyncQG\u0022: false,\r\n  \u0022sort\u0022: 0,\r\n  \u0022isSyncDashboard\u0022: false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/DonVi/delete"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DonVi/get-by-id/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/get-by-id/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "get-by-id",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DonVi/get-by-id/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DonVi/get-update-ma-co-quan",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/get-update-ma-co-quan",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "get-update-ma-co-quan"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DonVi/get-update-ma-co-quan"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DonVi/get-update-sort-don-vi",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/get-update-sort-don-vi",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "get-update-sort-don-vi"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DonVi/get-update-sort-don-vi"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DonVi/get-update-ma-co-quan-h",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/get-update-ma-co-quan-h",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "get-update-ma-co-quan-h"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DonVi/get-update-ma-co-quan-h"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/DonVi/get-list-dv-by-id",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/get-list-dv-by-id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "get-list-dv-by-id"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022start\u0022: 0,\r\n  \u0022limit\u0022: 0,\r\n  \u0022sortBy\u0022: \u0022string\u0022,\r\n  \u0022sortDesc\u0022: false,\r\n  \u0022content\u0022: \u0022string\u0022,\r\n  \u0022skip\u0022: 0,\r\n  \u0022idDonVi\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/DonVi/get-list-dv-by-id"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DonVi/get-don-vi-su-dung/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/get-don-vi-su-dung/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "get-don-vi-su-dung",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DonVi/get-don-vi-su-dung/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DonVi/getTree",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/getTree",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "getTree"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DonVi/getTree"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DonVi/getTreeAll",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/getTreeAll",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "getTreeAll"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DonVi/getTreeAll"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DonVi/getMaDonViCha",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/getMaDonViCha",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "getMaDonViCha"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DonVi/getMaDonViCha"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DonVi/UpdateCapDV",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/UpdateCapDV",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "UpdateCapDV"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DonVi/UpdateCapDV"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DonVi/Update_Is_Sync",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/Update_Is_Sync",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "Update_Is_Sync"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DonVi/Update_Is_Sync"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/DonVi/getAll",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/DonVi/getAll",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "DonVi",
+                "getAll"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/DonVi/getAll"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Files",
+      "item": [
+        {
+          "name": "POST /api/v1/files/uploadAvatar",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/files/uploadAvatar",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "files",
+                "uploadAvatar"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/files/uploadAvatar"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/files/uploadType",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/files/uploadType",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "files",
+                "uploadType"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/files/uploadType"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/files/uploadMulti",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/files/uploadMulti",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "files",
+                "uploadMulti"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/files/uploadMulti"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/files/get-list-files-by-id/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/files/get-list-files-by-id/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "files",
+                "get-list-files-by-id",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/files/get-list-files-by-id/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/files/view/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/files/view/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "files",
+                "view",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/files/view/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/files/download/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/files/download/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "files",
+                "download",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/files/download/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/files/delete-list-files",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/files/delete-list-files",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "files",
+                "delete-list-files"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/files/delete-list-files"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/files/delete/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/files/delete/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "files",
+                "delete",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/files/delete/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/files/uploadAvatarUser",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/files/uploadAvatarUser",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "files",
+                "uploadAvatarUser"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/files/uploadAvatarUser"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "GetCommon",
+      "item": [
+        {
+          "name": "POST /api/v1/GetCommon/GetCommon",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/GetCommon/GetCommon",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "GetCommon",
+                "GetCommon"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/GetCommon/GetCommon"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Logger",
+      "item": [
+        {
+          "name": "GET /api/v1/Logger/get-by-id/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Logger/get-by-id/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Logger",
+                "get-by-id",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Logger/get-by-id/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Logger/get-paging-params",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Logger/get-paging-params",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Logger",
+                "get-paging-params"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022start\u0022: 0,\r\n  \u0022limit\u0022: 0,\r\n  \u0022sortBy\u0022: \u0022string\u0022,\r\n  \u0022sortDesc\u0022: false,\r\n  \u0022content\u0022: \u0022string\u0022,\r\n  \u0022skip\u0022: 0,\r\n  \u0022donViId\u0022: \u0022string\u0022,\r\n  \u0022fullName\u0022: \u0022string\u0022,\r\n  \u0022collectionName\u0022: \u0022string\u0022,\r\n  \u0022userName\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Logger/get-paging-params"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Logger/test",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Logger/test",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Logger",
+                "test"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Logger/test"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Menu",
+      "item": [
+        {
+          "name": "POST /api/v1/Menu/create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Menu/create",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Menu",
+                "create"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022name\u0022: \u0022string\u0022,\r\n  \u0022path\u0022: \u0022string\u0022,\r\n  \u0022icon\u0022: \u0022string\u0022,\r\n  \u0022action\u0022: \u0022string\u0022,\r\n  \u0022resource\u0022: \u0022string\u0022,\r\n  \u0022parentId\u0022: \u0022string\u0022,\r\n  \u0022level\u0022: 0,\r\n  \u0022sort\u0022: 0,\r\n  \u0022listAction\u0022: [],\r\n  \u0022selected\u0022: false,\r\n  \u0022isChecked\u0022: false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Menu/create"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Menu/update",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Menu/update",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Menu",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022name\u0022: \u0022string\u0022,\r\n  \u0022path\u0022: \u0022string\u0022,\r\n  \u0022icon\u0022: \u0022string\u0022,\r\n  \u0022action\u0022: \u0022string\u0022,\r\n  \u0022resource\u0022: \u0022string\u0022,\r\n  \u0022parentId\u0022: \u0022string\u0022,\r\n  \u0022level\u0022: 0,\r\n  \u0022sort\u0022: 0,\r\n  \u0022listAction\u0022: [],\r\n  \u0022selected\u0022: false,\r\n  \u0022isChecked\u0022: false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Menu/update"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Menu/getTree",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Menu/getTree",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Menu",
+                "getTree"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Menu/getTree"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Menu/getTreeList",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Menu/getTreeList",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Menu",
+                "getTreeList"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Menu/getTreeList"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Menu/getTreeAll",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Menu/getTreeAll",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Menu",
+                "getTreeAll"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Menu/getTreeAll"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Menu/delete/{id}",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Menu/delete/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Menu",
+                "delete",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Menu/delete/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Menu/get-by-id/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Menu/get-by-id/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Menu",
+                "get-by-id",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Menu/get-by-id/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Menu/get-all",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Menu/get-all",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Menu",
+                "get-all"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Menu/get-all"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Menu/get-all-to-vm",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Menu/get-all-to-vm",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Menu",
+                "get-all-to-vm"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Menu/get-all-to-vm"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Menu/get-paging-params",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Menu/get-paging-params",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Menu",
+                "get-paging-params"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Menu/get-paging-params"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Test",
+      "item": [
+        {
+          "name": "GET /test",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/test",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "test"
+              ]
+            },
+            "body": null,
+            "description": "/test"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "UnitRole",
+      "item": [
+        {
+          "name": "POST /api/v1/UnitRole/create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/UnitRole/create",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "UnitRole",
+                "create"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022name\u0022: \u0022string\u0022,\r\n  \u0022code\u0022: \u0022string\u0022,\r\n  \u0022description\u0022: \u0022string\u0022,\r\n  \u0022sort\u0022: 0,\r\n  \u0022isSpecialUnit\u0022: false,\r\n  \u0022donVis\u0022: [],\r\n  \u0022donViIds\u0022: [],\r\n  \u0022unitUsing\u0022: [],\r\n  \u0022unitUsingIds\u0022: [],\r\n  \u0022isOnlySeeMe\u0022: false,\r\n  \u0022listAction\u0022: [],\r\n  \u0022listMenu\u0022: [],\r\n  \u0022listSubject\u0022: [],\r\n  \u0022level\u0022: 0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/UnitRole/create"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/UnitRole/update",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/UnitRole/update",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "UnitRole",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022name\u0022: \u0022string\u0022,\r\n  \u0022code\u0022: \u0022string\u0022,\r\n  \u0022description\u0022: \u0022string\u0022,\r\n  \u0022sort\u0022: 0,\r\n  \u0022isSpecialUnit\u0022: false,\r\n  \u0022donVis\u0022: [],\r\n  \u0022donViIds\u0022: [],\r\n  \u0022unitUsing\u0022: [],\r\n  \u0022unitUsingIds\u0022: [],\r\n  \u0022isOnlySeeMe\u0022: false,\r\n  \u0022listAction\u0022: [],\r\n  \u0022listMenu\u0022: [],\r\n  \u0022listSubject\u0022: [],\r\n  \u0022level\u0022: 0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/UnitRole/update"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/UnitRole/delete/{id}",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/UnitRole/delete/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "UnitRole",
+                "delete",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/UnitRole/delete/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/UnitRole/get-by-id/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/UnitRole/get-by-id/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "UnitRole",
+                "get-by-id",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/UnitRole/get-by-id/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/UnitRole/get",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/UnitRole/get",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "UnitRole",
+                "get"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/UnitRole/get"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/UnitRole/GetByCurrentUser",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/UnitRole/GetByCurrentUser",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "UnitRole",
+                "GetByCurrentUser"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/UnitRole/GetByCurrentUser"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/UnitRole/get-paging-params",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/UnitRole/get-paging-params",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "UnitRole",
+                "get-paging-params"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022start\u0022: 0,\r\n  \u0022limit\u0022: 0,\r\n  \u0022sortBy\u0022: \u0022string\u0022,\r\n  \u0022sortDesc\u0022: false,\r\n  \u0022content\u0022: \u0022string\u0022,\r\n  \u0022skip\u0022: 0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/UnitRole/get-paging-params"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/UnitRole/update-action",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/UnitRole/update-action",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "UnitRole",
+                "update-action"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022name\u0022: \u0022string\u0022,\r\n  \u0022code\u0022: \u0022string\u0022,\r\n  \u0022description\u0022: \u0022string\u0022,\r\n  \u0022sort\u0022: 0,\r\n  \u0022isSpecialUnit\u0022: false,\r\n  \u0022donVis\u0022: [],\r\n  \u0022donViIds\u0022: [],\r\n  \u0022unitUsing\u0022: [],\r\n  \u0022unitUsingIds\u0022: [],\r\n  \u0022isOnlySeeMe\u0022: false,\r\n  \u0022listAction\u0022: [],\r\n  \u0022listMenu\u0022: [],\r\n  \u0022listSubject\u0022: [],\r\n  \u0022level\u0022: 0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/UnitRole/update-action"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "POST /api/v1/Users/create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/create",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "create"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022userName\u0022: \u0022string\u0022,\r\n  \u0022email\u0022: \u0022string\u0022,\r\n  \u0022passwordSalt\u0022: \u0022string\u0022,\r\n  \u0022passwordHash\u0022: \u0022string\u0022,\r\n  \u0022fullName\u0022: \u0022string\u0022,\r\n  \u0022avatar\u0022: \u0022string\u0022,\r\n  \u0022idCBCC\u0022: \u0022string\u0022,\r\n  \u0022donVi\u0022: \u0022\u0022,\r\n  \u0022phongBan\u0022: \u0022\u0022,\r\n  \u0022donViIds\u0022: [],\r\n  \u0022donViIdsByUnitRole\u0022: [],\r\n  \u0022unitTreeRange\u0022: [],\r\n  \u0022unitRoleView\u0022: \u0022\u0022,\r\n  \u0022unitRoleId\u0022: \u0022string\u0022,\r\n  \u0022unitRoleCode\u0022: \u0022string\u0022,\r\n  \u0022levelUnitRole\u0022: 0,\r\n  \u0022isAppAuthentication\u0022: false,\r\n  \u0022isVerified\u0022: false,\r\n  \u0022isActived\u0022: false,\r\n  \u0022isSyncPasswordSuccess\u0022: false,\r\n  \u0022isRequireChangePassword\u0022: false,\r\n  \u0022isRequireVerify\u0022: false,\r\n  \u0022password\u0022: \u0022string\u0022,\r\n  \u0022oldPassword\u0022: \u0022string\u0022,\r\n  \u0022ability\u0022: [],\r\n  \u0022permissions\u0022: [],\r\n  \u0022menu\u0022: [],\r\n  \u0022token\u0022: \u0022string\u0022,\r\n  \u0022isOnlySeeMe\u0022: false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Users/create"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Users/create-user-sync-local",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/create-user-sync-local",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "create-user-sync-local"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022userName\u0022: \u0022string\u0022,\r\n  \u0022fullName\u0022: \u0022string\u0022,\r\n  \u0022donVi\u0022: \u0022\u0022,\r\n  \u0022roles\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Users/create-user-sync-local"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Users/update",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/update",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022userName\u0022: \u0022string\u0022,\r\n  \u0022email\u0022: \u0022string\u0022,\r\n  \u0022passwordSalt\u0022: \u0022string\u0022,\r\n  \u0022passwordHash\u0022: \u0022string\u0022,\r\n  \u0022fullName\u0022: \u0022string\u0022,\r\n  \u0022avatar\u0022: \u0022string\u0022,\r\n  \u0022idCBCC\u0022: \u0022string\u0022,\r\n  \u0022donVi\u0022: \u0022\u0022,\r\n  \u0022phongBan\u0022: \u0022\u0022,\r\n  \u0022donViIds\u0022: [],\r\n  \u0022donViIdsByUnitRole\u0022: [],\r\n  \u0022unitTreeRange\u0022: [],\r\n  \u0022unitRoleView\u0022: \u0022\u0022,\r\n  \u0022unitRoleId\u0022: \u0022string\u0022,\r\n  \u0022unitRoleCode\u0022: \u0022string\u0022,\r\n  \u0022levelUnitRole\u0022: 0,\r\n  \u0022isAppAuthentication\u0022: false,\r\n  \u0022isVerified\u0022: false,\r\n  \u0022isActived\u0022: false,\r\n  \u0022isSyncPasswordSuccess\u0022: false,\r\n  \u0022isRequireChangePassword\u0022: false,\r\n  \u0022isRequireVerify\u0022: false,\r\n  \u0022password\u0022: \u0022string\u0022,\r\n  \u0022oldPassword\u0022: \u0022string\u0022,\r\n  \u0022ability\u0022: [],\r\n  \u0022permissions\u0022: [],\r\n  \u0022menu\u0022: [],\r\n  \u0022token\u0022: \u0022string\u0022,\r\n  \u0022isOnlySeeMe\u0022: false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Users/update"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Users/update-unitRole",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/update-unitRole",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "update-unitRole"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022userName\u0022: \u0022string\u0022,\r\n  \u0022email\u0022: \u0022string\u0022,\r\n  \u0022passwordSalt\u0022: \u0022string\u0022,\r\n  \u0022passwordHash\u0022: \u0022string\u0022,\r\n  \u0022fullName\u0022: \u0022string\u0022,\r\n  \u0022avatar\u0022: \u0022string\u0022,\r\n  \u0022idCBCC\u0022: \u0022string\u0022,\r\n  \u0022donVi\u0022: \u0022\u0022,\r\n  \u0022phongBan\u0022: \u0022\u0022,\r\n  \u0022donViIds\u0022: [],\r\n  \u0022donViIdsByUnitRole\u0022: [],\r\n  \u0022unitTreeRange\u0022: [],\r\n  \u0022unitRoleView\u0022: \u0022\u0022,\r\n  \u0022unitRoleId\u0022: \u0022string\u0022,\r\n  \u0022unitRoleCode\u0022: \u0022string\u0022,\r\n  \u0022levelUnitRole\u0022: 0,\r\n  \u0022isAppAuthentication\u0022: false,\r\n  \u0022isVerified\u0022: false,\r\n  \u0022isActived\u0022: false,\r\n  \u0022isSyncPasswordSuccess\u0022: false,\r\n  \u0022isRequireChangePassword\u0022: false,\r\n  \u0022isRequireVerify\u0022: false,\r\n  \u0022password\u0022: \u0022string\u0022,\r\n  \u0022oldPassword\u0022: \u0022string\u0022,\r\n  \u0022ability\u0022: [],\r\n  \u0022permissions\u0022: [],\r\n  \u0022menu\u0022: [],\r\n  \u0022token\u0022: \u0022string\u0022,\r\n  \u0022isOnlySeeMe\u0022: false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Users/update-unitRole"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Users/delete/{id}",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/delete/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "delete",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Users/delete/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Users/get-by-id/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/get-by-id/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "get-by-id",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Users/get-by-id/{id}"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Users/get-all",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/get-all",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "get-all"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Users/get-all"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Users/get-paging-params",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/get-paging-params",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "get-paging-params"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022start\u0022: 0,\r\n  \u0022limit\u0022: 0,\r\n  \u0022sortBy\u0022: \u0022string\u0022,\r\n  \u0022sortDesc\u0022: false,\r\n  \u0022content\u0022: \u0022string\u0022,\r\n  \u0022skip\u0022: 0,\r\n  \u0022donViId\u0022: \u0022string\u0022,\r\n  \u0022status\u0022: false,\r\n  \u0022roleId\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Users/get-paging-params"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Users/get-paging-params-user-is-deleted",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/get-paging-params-user-is-deleted",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "get-paging-params-user-is-deleted"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022start\u0022: 0,\r\n  \u0022limit\u0022: 0,\r\n  \u0022sortBy\u0022: \u0022string\u0022,\r\n  \u0022sortDesc\u0022: false,\r\n  \u0022content\u0022: \u0022string\u0022,\r\n  \u0022skip\u0022: 0,\r\n  \u0022donViId\u0022: \u0022string\u0022,\r\n  \u0022status\u0022: false,\r\n  \u0022roleId\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Users/get-paging-params-user-is-deleted"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Users/change-profile",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/change-profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "change-profile"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022createdAt\u0022: \u0022string\u0022,\r\n  \u0022createdAtShow\u0022: \u0022string\u0022,\r\n  \u0022createdBy\u0022: \u0022string\u0022,\r\n  \u0022modifiedAt\u0022: \u0022string\u0022,\r\n  \u0022lastModifiedShow\u0022: \u0022string\u0022,\r\n  \u0022modifiedBy\u0022: \u0022string\u0022,\r\n  \u0022isDeleted\u0022: false,\r\n  \u0022userName\u0022: \u0022string\u0022,\r\n  \u0022email\u0022: \u0022string\u0022,\r\n  \u0022passwordSalt\u0022: \u0022string\u0022,\r\n  \u0022passwordHash\u0022: \u0022string\u0022,\r\n  \u0022fullName\u0022: \u0022string\u0022,\r\n  \u0022avatar\u0022: \u0022string\u0022,\r\n  \u0022idCBCC\u0022: \u0022string\u0022,\r\n  \u0022donVi\u0022: \u0022\u0022,\r\n  \u0022phongBan\u0022: \u0022\u0022,\r\n  \u0022donViIds\u0022: [],\r\n  \u0022donViIdsByUnitRole\u0022: [],\r\n  \u0022unitTreeRange\u0022: [],\r\n  \u0022unitRoleView\u0022: \u0022\u0022,\r\n  \u0022unitRoleId\u0022: \u0022string\u0022,\r\n  \u0022unitRoleCode\u0022: \u0022string\u0022,\r\n  \u0022levelUnitRole\u0022: 0,\r\n  \u0022isAppAuthentication\u0022: false,\r\n  \u0022isVerified\u0022: false,\r\n  \u0022isActived\u0022: false,\r\n  \u0022isSyncPasswordSuccess\u0022: false,\r\n  \u0022isRequireChangePassword\u0022: false,\r\n  \u0022isRequireVerify\u0022: false,\r\n  \u0022password\u0022: \u0022string\u0022,\r\n  \u0022oldPassword\u0022: \u0022string\u0022,\r\n  \u0022ability\u0022: [],\r\n  \u0022permissions\u0022: [],\r\n  \u0022menu\u0022: [],\r\n  \u0022token\u0022: \u0022string\u0022,\r\n  \u0022isOnlySeeMe\u0022: false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Users/change-profile"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Users/reset-password",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/reset-password",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "reset-password"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Users/reset-password"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Users/lock-account",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/lock-account",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "lock-account"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022isLock\u0022: false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Users/lock-account"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Users/change-password",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/change-password",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "change-password"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022,\r\n  \u0022userName\u0022: \u0022string\u0022,\r\n  \u0022password\u0022: \u0022string\u0022,\r\n  \u0022passwordSalt\u0022: \u0022string\u0022,\r\n  \u0022passwordHash\u0022: \u0022string\u0022,\r\n  \u0022newPass\u0022: \u0022string\u0022,\r\n  \u0022confirmPass\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Users/change-password"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Users/get-by-email/{email}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/get-by-email/{email}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "get-by-email",
+                "{email}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Users/get-by-email/{email}"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /api/v1/Users/create-user-by-don-vi",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/create-user-by-don-vi",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "create-user-by-don-vi"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \u0022id\u0022: \u0022string\u0022\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "/api/v1/Users/create-user-by-don-vi"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Users/get-default-password",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/get-default-password",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "get-default-password"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Users/get-default-password"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /api/v1/Users/reset-avatar/{id}",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/Users/reset-avatar/{id}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "Users",
+                "reset-avatar",
+                "{id}"
+              ]
+            },
+            "body": null,
+            "description": "/api/v1/Users/reset-avatar/{id}"
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
